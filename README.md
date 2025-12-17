@@ -2,6 +2,9 @@
 
 Predicting market reactions to Federal Reserve (FOMC) communications using multi-modal NLP and novel change detection features.
 
+## Quick Local host run
+Please check run.md :)
+
 ## Overview
 
 This project analyzes FOMC statements (2000-2025) to predict Treasury market reactions using:
